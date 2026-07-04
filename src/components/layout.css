@@ -1,0 +1,71 @@
+.layout {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.layout-header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.page {
+  display: grid;
+  gap: 12px;
+}
+
+.coin-list {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.coin-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 12px;
+  text-decoration: none;
+  color: #111;
+  background: #fff;
+}
+
+.coin-card:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.coin-image {
+  width: 32px;
+  height: 32px;
+}
+
+.coin-price {
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.back-button {
+  border: none;
+  background: #111827;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.page-state {
+  padding: 16px;
+  background: #f5f5f5;
+  border-radius: 8px;
+}
+
+.page-state.error {
+  color: #b91c1c;
+}
